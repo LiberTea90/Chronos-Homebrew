@@ -2,12 +2,58 @@
 <elements>
 	<info>
 		<name>Homebrew-Content</name>
-		<update version="1.4.0.6">
+		<update version="1.4.0.7">
 			<file name="Homebrew-Content.xml" url="https://raw.githubusercontent.com/LiberTea90/Chronos-Homebrew/master/Chronos/Homebrew-Content.xml" />
 		</update>
 	</info>
 	
+	<!-- Armor -->
+	
+	<element name="Consequence" type="Magic Item" source="Chronos Homebrew" id="ID_CHRONOS_HOMEBREW_MAGIC_ITEM_CONSEQUENCE">
+		<description>
+			<p class="indent">When the shield is equipped you gain the following benefits.</p>
+			<ul>
+				<li>While holding this shield, you gain a +2 bonus to your AC.</li>
+				<li>When you are targeted by an attack or damaging spell, store one of the damage dice to be used later.</li>
+				<li>The shield can store damage dice for up to 1 minute.  After which any dice which remain in the shield are lost.</li>
+				<li>As a Bonus Action you can expend any number of damage dice currently stored in the shield.  Choose a target within 10ft of you.  The target must make a Dexterity Saving Throw (DC 15) or take damage based on the damage dice expended.  On a successful save, the target takes half damage. </li>
+			</ul>			
+		</description>
+		<setters>
+			<set name="keywords">shield</set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type" addition="shield">Armor</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">2</set>
+			<set name="attunement">false</set>
+			<set name="armor">ID_INTERNAL_ARMOR_GROUP_SHIELD</set>
+			<set name="name-format">Consequence</set>
+		</setters>
+		<rules>
+			<stat name="ac:shield" value="2" bonus="enhancement" />
+		</rules>
+	</element>
+	
 	<!-- Weapons -->
+	
+		<element name="Cleaving Jade Axe" type="Magic Item" source="Chronos Homebrew" id="ID_CHRONOS_HOMEBREW_MAGIC_ITEM_CLEAVING_JADE_AXE">
+        <description>
+            <p><b>Cleave:</b> When you make an attack with this weapon you can choose to make it a Cleaving attack.  When you do, extend the weapon's range by an additional 5ft.  Any creature within 5ft of the target and also within the weapon's range is also targeted by the attack (using the same attack roll for each).</p>
+        </description>
+        <setters>
+            <set name="category">Magic Weapons</set>
+            <set name="cost" currency="gp">0</set>
+            <set name="type" addition="shortsword">Weapon</set>
+            <set name="rarity">Rare</set>
+            <set name="enhancement">2</set>
+            <set name="attunement">false</set>
+            <set name="weapon">Battleaxe</set>
+            <set name="name-format">Cleaving Jade Axe</set>
+        </setters>
+   </element>
+   
+   
 	
 		<element name="Throwing Hammer" type="Magic Item" source="Chronos Homebrew" id="ID_CHRONOS_HOMEBREW_MAGIC_ITEM_THROWING_HAMMER">
 			<supports>ID_INTERNAL_WEAPON_PROPERTY_THROWN</supports>
