@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Homebrew-Content</name>
-		<update version="1.4.0.7">
+		<update version="1.4.0.8">
 			<file name="Homebrew-Content.xml" url="https://raw.githubusercontent.com/LiberTea90/Chronos-Homebrew/master/Chronos/Homebrew-Content.xml" />
 		</update>
 	</info>
@@ -39,6 +39,7 @@
 	
 		<element name="Cleaving Jade Axe" type="Magic Item" source="Chronos Homebrew" id="ID_CHRONOS_HOMEBREW_MAGIC_ITEM_CLEAVING_JADE_AXE">
         <description>
+			<P>You have a +2 bonus to attack and damage rolls made with this magic weapon.</p>
             <p><b>Cleave:</b> When you make an attack with this weapon you can choose to make it a Cleaving attack.  When you do, extend the weapon's range by an additional 5ft.  Any creature within 5ft of the target and also within the weapon's range is also targeted by the attack (using the same attack roll for each).</p>
         </description>
         <setters>
